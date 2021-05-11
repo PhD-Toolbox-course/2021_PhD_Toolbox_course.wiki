@@ -30,6 +30,8 @@
 * [Data science competions](https://www.kaggle.com/)
 * [Paper with R code](https://figshare.com/articles/Letter-value_plots_Boxplots_for_large_data/4748227/1)
 * [R code best pratices](http://www.thertrader.com/2018/09/01/r-code-best-practices/)
+* [R style guide](https://style.tidyverse.org/)
+* [R visualization](https://wilkelab.org/SDS375/schedule.html)
 
 ***
 ## Miscellaneous
